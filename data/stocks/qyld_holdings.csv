@@ -1,102 +1,102 @@
 Ticker,Name,Weight
-AXON,Axon Enterprise Inc,0.15
-GEHC,Ge Healthcare Technology,0.14
-RKLB,Rocket Lab Corp,0.14
-ALNY,Alnylam Pharmaceuticals Inc,0.13
-DXCM,Dexcom Inc,0.13
-CPRT,Copart Inc,0.12
-CRWV,Coreweave Inc-Cl A,0.11
-NVDA,Nvidia Corp,8.24
-AAPL,Apple Inc,8.23
-MSFT,Microsoft Corp,6.31
-MU,Micron Technology Inc,4.43
-AMZN,Amazon.Com Inc,4.34
-AMD,Advanced Micro Devices,3.77
-TSLA,Tesla Inc,3.17
-META,Meta Platforms Inc,3.1
-GOOGL,Alphabet Inc-Cl A,3.05
-GOOG,Alphabet Inc-Cl C,2.84
-SPCX,Space Exploration Techn-Cl A,2.83
-WMT,Walmart Inc,2.61
-AVGO,Broadcom Inc,2.48
-INTC,Intel Corp,2.04
-PLTR,Palantir Technologies Inc-A,2.03
-COST,Costco Wholesale Corp,1.99
-CSCO,Cisco Systems Inc,1.88
-PANW,Palo Alto Networks Inc,1.39
-AMAT,Applied Materials Inc,1.34
-LRCX,Lam Research Corp,1.29
-NFLX,Netflix Inc,1.23
-CRWD,Crowdstrike Holdings Inc - A,1.18
-TXN,Texas Instruments Inc,1.16
-AMGN,Amgen Inc,1.06
-LIN,Linde Plc,1.05
-SHOP,Shopify Inc - Class A,0.91
-MRVL,Marvell Technology Inc,0.9
-GILD,Gilead Sciences Inc,0.87
-KLAC,Kla Corp,0.85
-ADI,Analog Devices Inc,0.85
-PEP,Pepsico Inc,0.83
-QCOM,Qualcomm Inc,0.83
-SNDK,Sandisk Corp,0.81
-ISRG,Intuitive Surgical Inc,0.71
-TMUS,T-Mobile Us Inc,0.7
+SNDK,Sandisk Corp,0.76
+TMUS,T-Mobile Us Inc,0.76
+ISRG,Intuitive Surgical Inc,0.69
 ASML,Asml Holding Nv-Ny Reg Shs,0.66
-STX,Seagate Technology Holdings,0.64
-VRTX,Vertex Pharmaceuticals Inc,0.59
-FTNT,Fortinet Inc,0.58
-WDC,Western Digital Corp,0.55
-ADP,Automatic Data Processing,0.54
-BKNG,Booking Holdings Inc,0.52
-SBUX,Starbucks Corp,0.51
-ADBE,Adobe Inc,0.47
-MAR,Marriott International -Cl A,0.46
-CSX,Csx Corp,0.41
+STX,Seagate Technology Holdings,0.66
+VRTX,Vertex Pharmaceuticals Inc,0.64
+WDC,Western Digital Corp,0.6
+SBUX,Starbucks Corp,0.54
+ADP,Automatic Data Processing,0.53
+BKNG,Booking Holdings Inc,0.5
+MAR,Marriott International -Cl A,0.47
+ADBE,Adobe Inc,0.45
+FTNT,Fortinet Inc,0.45
+CSX,Csx Corp,0.43
+REGN,Regeneron Pharmaceuticals,0.42
+CEG,Constellation Energy,0.42
 INTU,Intuit Inc,0.41
-MELI,Mercadolibre Inc,0.41
+MNST,Monster Beverage Corp,0.41
 ARM,Arm Holdings Plc-Adr,0.41
-CEG,Constellation Energy,0.4
-MNST,Monster Beverage Corp,0.4
-DDOG,Datadog Inc - Class A,0.4
+CDNS,Cadence Design Sys Inc,0.4
+SNPS,Synopsys Inc,0.4
+MRNA,Moderna Inc,0.39
 CTAS,Cintas Corp,0.39
-CDNS,Cadence Design Sys Inc,0.38
-REGN,Regeneron Pharmaceuticals,0.36
-SNPS,Synopsys Inc,0.36
-MDLZ,Mondelez International Inc-A,0.36
-CMCSA,Comcast Corp-Class A,0.35
-MRNA,Moderna Inc,0.35
-APP,Applovin Corp-Class A,0.35
-ROST,Ross Stores Inc,0.32
-DASH,Doordash Inc - A,0.32
+MELI,Mercadolibre Inc,0.37
+MDLZ,Mondelez International Inc-A,0.37
+CMCSA,Comcast Corp-Class A,0.36
+DDOG,Datadog Inc - Class A,0.35
+LITE,Lumentum Holdings Inc,0.34
+ROST,Ross Stores Inc,0.33
+DASH,Doordash Inc - A,0.33
 ORLY,O'Reilly Automotive Inc,0.32
-ABNB,Airbnb Inc-Class A,0.32
-AEP,American Electric Power,0.31
+AEP,American Electric Power,0.32
+APP,Applovin Corp-Class A,0.31
 HON,Honeywell International Inc,0.31
-LITE,Lumentum Holdings Inc,0.3
+ABNB,Airbnb Inc-Class A,0.31
+NXPI,Nxp Semiconductors Nv,0.29
+MPWR,Monolithic Power Systems Inc,0.27
 FAST,Fastenal Co,0.26
-NXPI,Nxp Semiconductors Nv,0.26
-FANG,Diamondback Energy Inc,0.25
-PCAR,Paccar Inc,0.25
-MPWR,Monolithic Power Systems Inc,0.25
+FANG,Diamondback Energy Inc,0.26
 BKR,Baker Hughes Co,0.25
+PCAR,Paccar Inc,0.24
 ADSK,Autodesk Inc,0.24
-MSTR,Strategy Inc- Cl A,0.23
-HONA,Honeywell Aerospace Inc,0.23
 PDD,Pdd Holdings Inc,0.23
-PYPL,Paypal Holdings Inc,0.22
-XEL,Xcel Energy Inc,0.22
-TER,Teradyne Inc,0.22
+XEL,Xcel Energy Inc,0.23
 CCEP,Coca-Cola Europacific Partners Plc,0.22
-KDP,Keurig Dr Pepper Inc,0.21
-TRI,Thomson Reuters Corp,0.21
-EXC,Exelon Corp,0.2
+HONA,Honeywell Aerospace Inc,0.22
+KDP,Keurig Dr Pepper Inc,0.22
+PYPL,Paypal Holdings Inc,0.22
+EXC,Exelon Corp,0.21
+MSTR,Strategy Inc- Cl A,0.21
+ROP,Roper Technologies Inc,0.21
 ALAB,Astera Labs Inc,0.2
+TRI,Thomson Reuters Corp,0.2
 IDXX,Idexx Laboratories Inc,0.2
-ROP,Roper Technologies Inc,0.19
-PAYX,Paychex Inc,0.19
-WDAY,Workday Inc-Class A,0.18
-MCHP,Microchip Technology Inc,0.18
-TTWO,Take-Two Interactive Softwre,0.17
-ODFL,Old Dominion Freight Line,0.17
+TER,Teradyne Inc,0.19
+MCHP,Microchip Technology Inc,0.19
+FER,Ferrovial Nv,0.18
+PAYX,Paychex Inc,0.18
+WDAY,Workday Inc-Class A,0.17
+AAPL,Apple Inc,8.24
+NVDA,Nvidia Corp,8.08
+MSFT,Microsoft Corp,6.35
+MU,Micron Technology Inc,4.52
+AMZN,Amazon.Com Inc,4.25
+AMD,Advanced Micro Devices,3.73
+TSLA,Tesla Inc,3.44
+META,Meta Platforms Inc,3.0
+WMT,Walmart Inc,2.72
+GOOGL,Alphabet Inc-Cl A,2.69
+SPCX,Space Exploration Techn-Cl A,2.61
+AVGO,Broadcom Inc,2.54
+GOOG,Alphabet Inc-Cl C,2.52
+COST,Costco Wholesale Corp,2.03
+PLTR,Palantir Technologies Inc-A,1.92
+CSCO,Cisco Systems Inc,1.86
+INTC,Intel Corp,1.56
+AMAT,Applied Materials Inc,1.4
+LRCX,Lam Research Corp,1.35
+PANW,Palo Alto Networks Inc,1.35
+TXN,Texas Instruments Inc,1.24
+NFLX,Netflix Inc,1.17
+CRWD,Crowdstrike Holdings Inc - A,1.16
+AMGN,Amgen Inc,1.14
+LIN,Linde Plc,1.07
+GILD,Gilead Sciences Inc,0.96
+KLAC,Kla Corp,0.93
+ADI,Analog Devices Inc,0.91
+SHOP,Shopify Inc - Class A,0.86
+PEP,Pepsico Inc,0.85
+QCOM,Qualcomm Inc,0.78
+MRVL,Marvell Technology Inc,0.78
 NBIS,Nebius Group Nv,0.17
-FER,Ferrovial Nv,0.16
+ODFL,Old Dominion Freight Line,0.16
+TTWO,Take-Two Interactive Softwre,0.16
+GEHC,Ge Healthcare Technology,0.16
+AXON,Axon Enterprise Inc,0.16
+RKLB,Rocket Lab Corp,0.15
+DXCM,Dexcom Inc,0.14
+CPRT,Copart Inc,0.13
+CRWV,Coreweave Inc-Cl A,0.11
+ALNY,Alnylam Pharmaceuticals Inc,0.1
