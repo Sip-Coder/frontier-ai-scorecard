@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "current": "2026-11-01",
+ "current": "2026-11-29",
  "cadence": "weekly (Sundays) + editions",
  "snapshots": [
   {
@@ -282,8 +282,8 @@
   {
    "date": "2026-11-01",
    "file": "2026-11-01",
-   "kind": "current",
-   "tag": "current"
+   "kind": "weekly",
+   "tag": null
   },
   {
    "date": "2026-11-08",
@@ -302,6 +302,12 @@
    "file": "2026-11-22",
    "kind": "edition",
    "tag": "edition"
+  },
+  {
+   "date": "2026-11-29",
+   "file": "2026-11-29",
+   "kind": "current",
+   "tag": "current"
   }
  ],
  "legacy": [
