@@ -284,6 +284,24 @@
    "file": "2026-11-01",
    "kind": "current",
    "tag": "current"
+  },
+  {
+   "date": "2026-11-08",
+   "file": "2026-11-08",
+   "kind": "edition",
+   "tag": "edition"
+  },
+  {
+   "date": "2026-11-15",
+   "file": "2026-11-15",
+   "kind": "edition",
+   "tag": "edition"
+  },
+  {
+   "date": "2026-11-22",
+   "file": "2026-11-22",
+   "kind": "edition",
+   "tag": "edition"
   }
  ],
  "legacy": [
